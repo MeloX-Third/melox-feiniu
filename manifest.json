@@ -1,14 +1,43 @@
 {
   "id": "org.melox.feiniu",
   "name": "飞牛音乐",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "apiVersion": 1,
   "entry": "index.js",
-  "capabilities": ["ui", "search", "playback", "lyrics", "playlists"],
+  "capabilities": [
+    "ui",
+    "search",
+    "playback",
+    "lyrics",
+    "download",
+    "playlists",
+    "playlistWrite",
+    "playlistCreate",
+    "playlistRename",
+    "playlistDelete",
+    "playlistRemoveMember",
+    "albums",
+    "artists",
+    "homeFeed",
+    "userLibrary",
+    "favorites"
+  ],
   "lanCookie": "music-token",
   "contributions": [
-    {"id": "connection", "title": "飞牛账号", "slot": "pluginDetails"},
-    {"id": "catalog", "title": "飞牛曲库", "slot": "library"},
-    {"id": "browse", "title": "飞牛曲库", "slot": "home"}
+    {
+      "id": "connection",
+      "title": "飞牛账号",
+      "slot": "pluginDetails"
+    },
+    {
+      "id": "catalog",
+      "title": "飞牛曲库",
+      "slot": "library"
+    },
+    {
+      "id": "browse",
+      "title": "飞牛漫游与曲库",
+      "slot": "home"
+    }
   ]
 }
